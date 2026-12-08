@@ -1,8 +1,8 @@
 # CREATING PRIVATE BLOCKCHAIN
 
-## NAME:KAVIN RAJ S
+## NAME:Sriharan J V
 
-## REGISTER NUMBER:212223100019
+## REGISTER NUMBER:212223100054
 
 ## AIM
 To create a private Ethereum blockchain, configure and connect two nodes, create Ethereum accounts, allocate Ether, and deploy and execute a smart contract using Geth and Remix IDE.
